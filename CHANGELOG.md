@@ -1,3 +1,9 @@
+# [Unreleased]
+
+Security
+---
+* Bumped the docsrc `vite` override from `^6.4.4` to `^6.4.6`, fixing a critical Dependabot alert: [GHSA-p4f5-76q4-ffq7](https://github.com/advisories/GHSA-p4f5-76q4-ffq7) (remote code execution through a network-exposed dev server). Dev-server only; the published docs site and the plugin are unaffected.
+
 # 3.1.0
 
 Added
